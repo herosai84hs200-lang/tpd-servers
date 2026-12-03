@@ -16,7 +16,6 @@ vless://2c494899-7272-4e5e-b3c4-5574773c115a@www.airpaz.com:443?alpn=http%2F1.1&
 vless://340a2476-031a-4863-95f5-7e7a58a8b371@techylist.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&host=zzz.5thsev.site&path=%2Flivecgoz&security=tls&sni=zzz.5thsev.site&type=ws#Vvip-GWbyCzDec1
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo3Nm9mamxwcmx0ajdjcWc1@103.107.53.11:17385?type=tcp#Thai%28%F0%9F%87%B9%F0%9F%87%AD%E2%80%8B%29-Unlimited
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpFRWxsblFxNHlhU3BtSDhLenprVmN3@46.8.180.216:1080#Shadowsocks-United%20States%20%F0%9F%87%BA%F0%9F%87%B8
-vless://436250ad-e746-4468-ae6d-d30a0860009d@34.65.182.95:443?type=tcp&encryption=none&security=reality&pbk=bbUmrmbd65seAs55akDbHQ23tn3TJg22JIIGsqXdewk&fp=firefox&sni=www.sony.com&sid=acb67d18&spx=%2F&flow=xtls-rprx-vision#EU-Switzerland-18
 # Subscription feed
 https://www.softvtun.pro/api/subscription?user=6b06b6a79dc151ccae8986f1
 vless://SoonTeam@info.com:1000?encryption=none&security=none&type=tcp#%40SoonTeam%7C%F0%9F%93%8A2.47TB
