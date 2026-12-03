@@ -1,0 +1,5 @@
+sstp-host=sg1.cactussstp.com
+sstp-port=443
+sstp-user=Chanel_vpn_proxy66
+sstp-pass=Chanel_ProxyArc
+sstp-auth=mschapv2
