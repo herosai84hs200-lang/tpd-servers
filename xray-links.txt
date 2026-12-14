@@ -5,8 +5,6 @@ ss://chacha20-ietf-poly1305:l01yvoj2wsf0bxxe@172.255.212.60:22106#SIN%F0%9F%87%B
 ss://chacha20-ietf-poly1305:q9srs9inswrcvu5p@89.251.25.149:41749#%F0%9F%87%B8%F0%9F%87%AC%E2%80%8B-500GB
 ss://chacha20-ietf-poly1305:jj1omzvvy15585ek@209.33.172.30:18823#JP%F0%9F%87%AF%F0%9F%87%B5-2TB
 ss://chacha20-ietf-poly1305:8z9mtn6xi7rahog8@85.149.212.11:34866#SG%F0%9F%87%B8%F0%9F%87%AC%E2%80%8B-2TB
-ss://chacha20-ietf-poly1305:xo31qal64upkmxgd@103.58.150.254:16742#TH%F0%9F%87%B9%F0%9F%87%AD-Unlimited
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo3Nm9mamxwcmx0ajdjcWc1@103.107.53.11:17385?type=tcp#Thai%28%F0%9F%87%B9%F0%9F%87%AD%E2%80%8B%29-Unlimited
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpFRWxsblFxNHlhU3BtSDhLenprVmN3@46.8.180.216:1080#Shadowsocks-United%20States%20%F0%9F%87%BA%F0%9F%87%B8
 # Subscription feed
 https://www.softvtun.pro/api/subscription?user=6b06b6a79dc151ccae8986f1
