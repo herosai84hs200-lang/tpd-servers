@@ -1,0 +1,6 @@
+# TaiOn remote config v1 - routes/endpoints only, NO keys/secrets
+version=1
+base=https://tpd-servers.pages.dev/warp-reg
+base=https://oc-servers.pages.dev/warp-reg
+base=https://oc-config.pages.dev/warp-reg
+base=https://tpd-gate.pages.dev/warp-reg
