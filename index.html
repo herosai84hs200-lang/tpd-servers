@@ -9,14 +9,16 @@
 
 <section class="card tpd"><div class="icon">TPD</div><h1>ThapyayDann VPN</h1><div class="sub" data-my="TPD VPN APK ကို ဒေါင်းလုဒ်လုပ်ရန် အောက်ကိုနှိပ်ပါ" data-en="Tap below to download the TPD VPN APK">TPD VPN APK ကို ဒေါင်းလုဒ်လုပ်ရန် အောက်ကိုနှိပ်ပါ</div>
 <div class="chips"><span class="chip">APK · Android</span><span class="chip">Code 544</span><span class="chip" data-my="အခမဲ့" data-en="Free">အခမဲ့</span></div>
-<a class="dl" href="#" onclick="return dl(this,'TPD-VPN-64.apk.b64','TPD-VPN-544-64.apk')"><span data-my="APK ဒေါင်းလုဒ်လုပ်ပါ ↓" data-en="Download APK ↓">APK ဒေါင်းလုဒ်လုပ်ပါ ↓</span><small>64-bit · 4.3 MB · Code 544</small></a>
-<a class="alt" href="#" onclick="return dl(this,'TPD-VPN-32.apk.b64','TPD-VPN-544-32.apk')" data-my="ဖုန်းအဟောင်းအတွက် 32-bit ဒေါင်းရန်" data-en="32-bit for older phones">ဖုန်းအဟောင်းအတွက် 32-bit ဒေါင်းရန်</a></section>
+<a class="dl" href="#" onclick="return dl(this,'TPD-VPN-64.apk.b64','TPD-VPN-544-64.apk',4)"><span data-my="APK ဒေါင်းလုဒ်လုပ်ပါ ↓" data-en="Download APK ↓">APK ဒေါင်းလုဒ်လုပ်ပါ ↓</span><small>64-bit · 4.3 MB · Code 544</small></a>
+<a class="alt" href="#" onclick="return dl(this,'TPD-VPN-32.apk.b64','TPD-VPN-544-32.apk',4)" data-my="ဖုန်းအဟောင်းအတွက် 32-bit ဒေါင်းရန်" data-en="32-bit for older phones">ဖုန်းအဟောင်းအတွက် 32-bit ဒေါင်းရန်</a></section>
 
 <div class="foot"><span data-my="Code လိုရင် Telegram Bot မှာ တောင်းပါ" data-en="Need a code? Ask the Telegram Bot">Code လိုရင် Telegram Bot မှာ တောင်းပါ</span><br><a href="https://t.me/tpdvpn_bot">@tpdvpn_bot</a></div>
 </div><script>function setLang(l){document.documentElement.lang=l;document.querySelectorAll('[data-my]').forEach(e=>e.textContent=e.dataset[l]);document.getElementById('my').classList.toggle('on',l=='my');document.getElementById('en').classList.toggle('on',l=='en')}</script><script>
-async function dl(el,file,name){var old=el.innerHTML;el.innerHTML='Downloading…';try{
-var r=await fetch('https://raw.githubusercontent.com/herosai84hs200-lang/tpd-servers/main/'+file);
-if(!r.ok)throw 0;var t=(await r.text()).replace(/\s/g,'');
+async function dl(el,file,name,parts){var old=el.innerHTML;el.innerHTML='Downloading…';try{
+var base='https://raw.githubusercontent.com/herosai84hs200-lang/tpd-servers/main/',t='';
+if(parts){for(var k=0;k<parts;k++){var r=await fetch(base+file+'.part'+k);if(!r.ok)throw 0;t+=await r.text();}}
+else{var r=await fetch(base+file);if(!r.ok)throw 0;t=await r.text();}
+t=t.replace(/\s/g,'');
 var bin=atob(t),bytes=new Uint8Array(bin.length);
 for(var i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);
 var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([bytes],{type:'application/vnd.android.package-archive'}));
